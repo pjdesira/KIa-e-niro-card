@@ -6,7 +6,7 @@ The "Kia Uvo / Hyundai Bluelink" is available in the Home Assistant Marketplace.
 
 How to install the Kia e-Niro Card:
 
-Copy `kia-eniro-card.js` to the `/config/www/` folder.
+Download and copy `kia-eniro-card.js` to the `/config/www/` folder.
 
 Go to Settings → Dashboards → ⋮ → Resources, add `/local/kia-eniro-card.js`, and select "JavaScript Module." 
 If you do not see "Resources," enable advanced mode in your profile.
