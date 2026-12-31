@@ -1,6 +1,8 @@
 # Kia-e-niro-card
 Home Assistant - A card that displays all the key entities that allow for interaction with the Kia e-Niro
 
+ATTENTION: New release v1.01 available to download.
+
 To use this card, you must have the "Kia Uvo / Hyundai Bluelink" integration installed.
 The "Kia Uvo / Hyundai Bluelink" is available in the Home Assistant Marketplace.
 
